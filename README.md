@@ -2,7 +2,7 @@
 
 Like "shacl-vue-lib".
 
-This is the main library behind [`shacl-vue`](https://github.com/psychoinformatics-de/shacl-vue).
+This is the main library behind the SHACL form/data-related functionality of [`shacl-vue`](https://hub.psychoinformatics.de/datalink/shacl-vue).
 
 ## Usage
 
@@ -18,7 +18,7 @@ npm install shacl-tulip
 Clone the source code:
 
 ```
-git clone https://github.com/psychoinformatics-de/shacl-tulip.git <path>
+git clone https://hub.psychoinformatics.de/datalink/shacl-vue.git <path>
 ```
 
 Install the library into your virtual environment and project:
